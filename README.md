@@ -1,4 +1,4 @@
-# Support Vector Machine (SVM) Iris Classification
+# Support Vector Machine (SVM) Classification
 
 ## Table of Contents
 - [What is Support Vector Machine?](#what-is-support-vector-machine)
